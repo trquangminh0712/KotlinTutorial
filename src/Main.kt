@@ -13,4 +13,15 @@ fun main() {
     val name = "TranQuangMinh"
     println(name + " sinh nam " +birthYear+" hoc lop " + grade)
 
+    //kotlin strings
+    val adress = "Ngan Thuan"
+    val city = "Ngan Thuan" // Declaring a new variable with the same literal value as 'adress'
+    println(adress[3])
+    println("the length of the adress is " +  adress.length)
+    println(adress.uppercase())
+    println(city==adress)
+    println(city.compareTo(adress))
+    var txt1 = "It's alright"
+    println(txt1)
+    println("the length of the adress is ${adress.length}"   )
 }
