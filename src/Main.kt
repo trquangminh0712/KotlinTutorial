@@ -6,4 +6,11 @@ fun main() {
     Mai Phu Tan*/
     println("beo")
 
+    //variable
+    val birthYear = 2008
+    var grade = "12D1"
+   grade="12A1"
+    val name = "TranQuangMinh"
+    println(name + " sinh nam " +birthYear+" hoc lop " + grade)
+
 }
