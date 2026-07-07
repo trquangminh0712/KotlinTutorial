@@ -24,4 +24,24 @@ fun main() {
     var txt1 = "It's alright"
     println(txt1)
     println("the length of the adress is ${adress.length}"   )
+    val ísPhuTanskinny = false
+    val isPhuTanfat = true
+    println(isPhuTanfat)
+    println(ísPhuTanskinny)
+    var phutanweight = 100
+    var quangminhweight = 70
+    println(phutanweight > quangminhweight)
+    println(phutanweight < quangminhweight)
+    if(phutanweight>quangminhweight){
+        println("Phú Tân béo hơn Quang Minh")
+    }
+    else if(phutanweight ==quangminhweight){
+    println("Phú Tân béo bằng với Quang Minh")
+    }
+    else{
+        println("Phú Tân gầy hơn Quang Minh")
+    }
+    var weight= 100
+    val greeting=if(weight>80) "chao beo" else "chao gay"
+    println(greeting)
 }
