@@ -44,4 +44,14 @@ fun main() {
     var weight= 100
     val greeting=if(weight>80) "chao beo" else "chao gay"
     println(greeting)
+    val chieucao = 160
+    val dangnguoi = when(chieucao){
+     150 -> "sieu lun"
+     160 -> "lun"
+     170 -> "trungbinh"
+     180 -> "cao"
+     else -> "khong biet"
+    }
+ println(dangnguoi)
+ 
 }
